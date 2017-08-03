@@ -1,0 +1,1 @@
+Add heroes in the heroes.html file. Make sure you add heroes and at least an image of the hero. If possible make sure you also have details about the hero.
